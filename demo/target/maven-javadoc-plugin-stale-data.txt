@@ -1,0 +1,46 @@
+@options
+@packages
+-classpath
+'C:/Users/dcrep/.m2/repository/com/google/code/gson/gson/2.15.0/gson-2.15.0.jar;C:/Users/dcrep/.m2/repository/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'c:/Users/dcrep/Desktop/Universidad/2º_Informatica/Programacion III/sesion13/Sesion13/demo/src/main/java'
+-author
+-bottom
+'Copyright &#169; 1980. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'c:/Users/dcrep/Desktop/Universidad/2º_Informatica/Programacion III/sesion13/Sesion13/demo/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'demo 1.0-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' 'c:/Users/dcrep/Desktop/Universidad/2º_Informatica/Programacion III/sesion13/Sesion13/demo/target/javadoc-bundle-options'
+-notimestamp
+-use
+-version
+-windowtitle
+'demo 1.0-SNAPSHOT API'
+demo
+C:\Users\dcrep\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar = 1796816641949
+C:\Users\dcrep\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar = 1796816642466
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\src\main\java = 1796816427725
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\allclasses-index.html = 1796817727163
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\allpackages-index.html = 1796817727169
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\element-list = 1796817727084
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\help-doc.html = 1796817727230
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\index-all.html = 1796817727198
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\index.html = 1796817727210
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\member-search-index.js = 1796817727179
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\module-search-index.js = 1796817727172
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\overview-tree.html = 1796817727143
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\package-search-index.js = 1796817727175
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\search.html = 1796817727204
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\tag-search-index.js = 1796817727181
+c:\Users\dcrep\Desktop\Universidad\2º_Informatica\Programacion III\sesion13\Sesion13\demo\target\site\apidocs\type-search-index.js = 1796817727177
